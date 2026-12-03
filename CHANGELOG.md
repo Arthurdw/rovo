@@ -21,6 +21,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [0.4.19] - 2026-12-03
+
+### Chores
+
+- chore(deps): bump the cargo-minor-patch group with 3 updates ([#110](https://github.com/Arthurdw/rovo/pull/110)) by @dependabot[bot]
+- chore(deps): bump gradle-wrapper from 9.9.1 to 9.9.2 in /jetbrains-plugin in the gradle-minor-patch group ([#112](https://github.com/Arthurdw/rovo/pull/112)) by @dependabot[bot]
+- chore(deps): bump the npm-minor-patch group in /vscode-rovo with 3 updates ([#111](https://github.com/Arthurdw/rovo/pull/111)) by @dependabot[bot]
+- chore(deps): bump the github-actions-minor-patch group with 3 updates ([#113](https://github.com/Arthurdw/rovo/pull/113)) by @dependabot[bot]
+
 ## [0.4.18] - 2026-11-25
 
 ### Chores
