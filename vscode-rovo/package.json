@@ -108,6 +108,11 @@
     "ovsx": "^1.4.0",
     "typescript": "^6.0.3"
   },
+  "overrides": {
+    "@vscode/vsce": {
+      "minimatch": "^11.0.8"
+    }
+  },
   "allowScripts": {
     "esbuild": true,
     "@vscode/vsce-sign": true
