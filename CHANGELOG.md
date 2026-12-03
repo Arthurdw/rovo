@@ -21,6 +21,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [0.4.20] - 2026-12-03
+
+### Bug Fixes
+
+- fix(deps): resolve minimatch and cross-spawn security alerts ([#119](https://github.com/Arthurdw/rovo/pull/119)) by @Arthurdw
+
+### Chores
+
+- chore(deps): bump trybuild from 1.0.125 to 1.0.126 in the cargo-minor-patch group ([#114](https://github.com/Arthurdw/rovo/pull/114)) by @dependabot[bot]
+- chore(deps-dev): bump the npm-minor-patch group in /vscode-rovo with 4 updates ([#115](https://github.com/Arthurdw/rovo/pull/115)) by @dependabot[bot]
+- chore(deps): bump vscode-languageclient from 11.0.1 to 12.0.0 in /vscode-rovo ([#116](https://github.com/Arthurdw/rovo/pull/116)) by @dependabot[bot]
+- chore(deps): bump taiki-e/install-action from 2.90.8 to 2.90.11 in the github-actions-minor-patch group ([#117](https://github.com/Arthurdw/rovo/pull/117)) by @dependabot[bot]
+- chore(deps): bump gradle-wrapper from 9.9.2 to 9.9.3 in /jetbrains-plugin in the gradle-minor-patch group ([#118](https://github.com/Arthurdw/rovo/pull/118)) by @dependabot[bot]
+
 ## [0.4.19] - 2026-12-03
 
 ### Chores
