@@ -4,6 +4,10 @@ version = "0.0.0"
 edition = "2021"
 publish = false
 
+# Standalone workspace so tools that only see this directory (e.g. Dependabot)
+# don't mistake it for a member of the root workspace
+[workspace]
+
 [dependencies]
 rovo = { path = "../.." }
 axum = "0.8"
