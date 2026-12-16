@@ -21,6 +21,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [0.4.21] - 2026-12-16
+
+### Bug Fixes
+
+- fix(deps): unblock CI security audit and dependency updates ([#124](https://github.com/Arthurdw/rovo/pull/124)) by @Arthurdw
+
+### Chores
+
+- chore(deps): bump the github-actions-minor-patch group with 2 updates ([#122](https://github.com/Arthurdw/rovo/pull/122)) by @dependabot[bot]
+
 ## [0.4.20] - 2026-12-03
 
 ### Bug Fixes
