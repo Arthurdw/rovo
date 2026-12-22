@@ -1000,7 +1000,7 @@ checksum = "d902046e6a28a1e4c3cab97258a0ce11e994903f01c2d97a9447a0b3df85f4f6"
 
 [[package]]
 name = "rovo"
-version = "0.4.21"
+version = "0.4.22"
 dependencies = [
  "aide",
  "axum",
@@ -1022,7 +1022,7 @@ dependencies = [
 
 [[package]]
 name = "rovo-lsp"
-version = "0.4.21"
+version = "0.4.22"
 dependencies = [
  "once_cell",
  "regex",
@@ -1035,7 +1035,7 @@ dependencies = [
 
 [[package]]
 name = "rovo-macros"
-version = "0.4.21"
+version = "0.4.22"
 dependencies = [
  "proc-macro2",
  "quote",

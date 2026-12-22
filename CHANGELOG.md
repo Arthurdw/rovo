@@ -21,6 +21,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [0.4.22] - 2026-12-22
+
+### Features
+
+- feat: add into_openapi to export the spec without a server ([#130](https://github.com/Arthurdw/rovo/pull/130)) by @Arthurdw
+
+### Chores
+
+- chore(deps): upgrade Rust and npm dependencies ([#131](https://github.com/Arthurdw/rovo/pull/131)) by @Arthurdw
+- chore(deps): bump the github-actions-minor-patch group with 2 updates ([#127](https://github.com/Arthurdw/rovo/pull/127)) by @dependabot[bot]
+- chore(deps-dev): bump the npm-minor-patch group in /vscode-rovo with 5 updates ([#126](https://github.com/Arthurdw/rovo/pull/126)) by @dependabot[bot]
+- chore(deps): bump gradle-wrapper from 9.9.3 to 9.9.4 in /jetbrains-plugin in the gradle-minor-patch group ([#128](https://github.com/Arthurdw/rovo/pull/128)) by @dependabot[bot]
+
 ## [0.4.21] - 2026-12-16
 
 ### Bug Fixes
