@@ -700,7 +700,7 @@ pub fn router() -> Router<AppState> {
 }
 ```
 
-Then write the spec from a test or a small binary:
+Then write the spec from a test or a small binary, using `serde_json`:
 
 ```rust
 #[test]
@@ -710,7 +710,7 @@ fn export_openapi() {
 }
 ```
 
-To export on every build, move the routes to their own library crate, add it to the `[build-dependencies]` of your server crate, and call it from `build.rs` (a build script can't use the crate it builds):
+To export on every build, move the routes to their own library crate, add it and `serde_json` to the `[build-dependencies]` of your server crate, and call it from `build.rs` (a build script can't use the crate it builds):
 
 ```rust
 fn main() {
