@@ -685,6 +685,43 @@ Rovo automatically serves your OpenAPI specification in multiple formats:
 
 All formats are automatically available when you use `.with_oas()` or `.with_oas_route()`.
 
+### Exporting the spec to a file
+
+`.into_openapi()` returns the finished spec without starting a server. Keep your routes in a function, so your app and the export share them:
+
+```rust
+pub fn router() -> Router<AppState> {
+    let mut api = OpenApi::default();
+    api.info.title = "My API".to_string();
+
+    Router::new()
+        .route("/users", get(list_users))
+        .with_oas(api)
+}
+```
+
+Then write the spec from a test or a small binary:
+
+```rust
+#[test]
+fn export_openapi() {
+    let spec = serde_json::to_string_pretty(&router().into_openapi()).unwrap();
+    std::fs::write("openapi.json", spec).unwrap();
+}
+```
+
+To export on every build, move the routes to their own library crate, add it to the `[build-dependencies]` of your server crate, and call it from `build.rs` (a build script can't use the crate it builds):
+
+```rust
+fn main() {
+    let out = std::path::Path::new(&std::env::var("OUT_DIR").unwrap()).join("openapi.json");
+    let spec = serde_json::to_string_pretty(&my_api::router().into_openapi()).unwrap();
+    std::fs::write(out, spec).unwrap();
+}
+```
+
+Read it back with `include_str!(concat!(env!("OUT_DIR"), "/openapi.json"))`.
+
 ## Examples
 
 | Example | Shows |

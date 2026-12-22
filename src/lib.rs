@@ -573,6 +573,30 @@ where
         })
     }
 
+    /// Build the `OpenAPI` spec without serving it
+    ///
+    /// Starts from the spec passed to [`with_oas`](Self::with_oas) (or an empty one) and
+    /// adds every documented route. No server or state value is needed, so this can be
+    /// used to write the spec to a file from a test, a small binary or a build script.
+    ///
+    /// # Example
+    ///
+    /// ```
+    /// use rovo::{aide::openapi::OpenApi, Router};
+    ///
+    /// let mut api = OpenApi::default();
+    /// api.info.title = "My API".to_string();
+    ///
+    /// let spec = Router::<()>::new().with_oas(api).into_openapi();
+    /// assert_eq!(spec.info.title, "My API");
+    /// ```
+    #[must_use]
+    pub fn into_openapi(self) -> OpenApi {
+        let mut api = self.oas_spec.unwrap_or_default();
+        let _ = self.inner.finish_api(&mut api);
+        api
+    }
+
     /// Finish building the API and return an axum Router for further configuration
     pub fn finish_api(self, api: &mut aide::openapi::OpenApi) -> ::axum::Router<S> {
         self.inner.finish_api(api)
@@ -662,6 +686,16 @@ impl StatefulRouter {
             oas_route: self.oas_route,
         };
         router.finish()
+    }
+
+    /// Build the `OpenAPI` spec without serving it
+    ///
+    /// See [`Router::into_openapi`].
+    #[must_use]
+    pub fn into_openapi(self) -> OpenApi {
+        let mut api = self.oas_spec.unwrap_or_default();
+        let _ = self.inner.finish_api(&mut api);
+        api
     }
 }
 
